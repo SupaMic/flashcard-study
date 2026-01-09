@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:09:46.012Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 2</quiz>
+  </metadata>
+  <question id="question-20788058-2">
+    <number>1</number>
+    <text>Arrays are best suited for applications where ______ is required.</text>
+    <options>
+      <option value="0" selected="true">Fast random access</option>
+      <option value="1" selected="false">Frequent insertions and deletions</option>
+      <option value="2" selected="false">Dynamic resizing</option>
+      <option value="3" selected="false">Storing heterogeneous data types</option>
+    </options>
+  </question>
+  <question id="question-20788058-5">
+    <number>2</number>
+    <text>How is an element accessed in an array?</text>
+    <options>
+      <option value="0" selected="true">Using an index</option>
+      <option value="1" selected="false">Using a key-value pair</option>
+      <option value="2" selected="false">By traversing from the first element</option>
+      <option value="3" selected="false">By dynamically searching for it</option>
+    </options>
+  </question>
+  <question id="question-20788058-1">
+    <number>3</number>
+    <text>In a doubly linked list, which pointer facilitates backward traversal?</text>
+    <options>
+      <option value="0" selected="true">Previous pointer</option>
+      <option value="1" selected="false">Next pointer</option>
+      <option value="2" selected="false">Head pointer</option>
+      <option value="3" selected="false">Tail pointer</option>
+    </options>
+  </question>
+  <question id="question-20788058-3">
+    <number>4</number>
+    <text>How many pointers are there in a node of a doubly linked list?</text>
+    <options>
+      <option value="0" selected="true">Two</option>
+      <option value="1" selected="false">One</option>
+      <option value="2" selected="false">Three</option>
+      <option value="3" selected="false">Zero</option>
+    </options>
+  </question>
+  <question id="question-20788058-4">
+    <number>5</number>
+    <text>What is the best method to insert a node at a specific position in a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Traverse the list to the desired position and update pointers</option>
+      <option value="1" selected="false">Insert the node at the head and shift elements forward</option>
+      <option value="2" selected="false">Allocate a new list and merge it with the existing one</option>
+      <option value="3" selected="false">Reverse the entire list before inserting</option>
+    </options>
+  </question>
+</quiz_capture>

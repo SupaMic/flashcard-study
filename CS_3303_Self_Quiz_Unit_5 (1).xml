@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:01:53.310Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 5</quiz>
+  </metadata>
+  <question id="question-21126706-4">
+    <number>1</number>
+    <text>A post-order traversal is particularly useful for ______ trees before deletion.</text>
+    <options>
+      <option value="0" selected="true">Deleting</option>
+      <option value="1" selected="false">Searching</option>
+      <option value="2" selected="false">Sorting</option>
+      <option value="3" selected="false">Coloring</option>
+    </options>
+  </question>
+  <question id="question-21126706-3">
+    <number>2</number>
+    <text>Which of the following is a key principle of dynamic programming?</text>
+    <options>
+      <option value="0" selected="true">Overlapping subproblems and optimal substructure</option>
+      <option value="1" selected="false">Divide and conquer</option>
+      <option value="2" selected="false">Solving problems greedily</option>
+      <option value="3" selected="false">Brute force approach</option>
+    </options>
+  </question>
+  <question id="question-21126706-1">
+    <number>3</number>
+    <text>True or False: A pre-order traversal visits the root node before its left and right subtrees.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-21126706-5">
+    <number>4</number>
+    <text>In an AVL tree, what is the time complexity of searching for an element?</text>
+    <options>
+      <option value="0" selected="true">O(log n)</option>
+      <option value="1" selected="false">O(1)</option>
+      <option value="2" selected="false">O(n)</option>
+      <option value="3" selected="false">O(n log n)</option>
+    </options>
+  </question>
+  <question id="question-21126706-2">
+    <number>5</number>
+    <text>What is the maximum height difference allowed between left and right subtrees in an AVL tree?</text>
+    <options>
+      <option value="0" selected="true">1</option>
+      <option value="1" selected="false">0</option>
+      <option value="2" selected="false">2</option>
+      <option value="3" selected="false">No limit</option>
+    </options>
+  </question>
+</quiz_capture>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:26:15.253Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 4</quiz>
+  </metadata>
+  <question id="question-21083843-1">
+    <number>1</number>
+    <text>The in-order successor of a node in a BST is the node with the smallest value in its ________ subtree.</text>
+    <options>
+      <option value="0" selected="true">Right</option>
+      <option value="1" selected="false">Left</option>
+      <option value="2" selected="false">Parent</option>
+      <option value="3" selected="false">Root</option>
+    </options>
+  </question>
+  <question id="question-21083843-4">
+    <number>2</number>
+    <text>Which traversal method visits nodes in sorted order when applied to a Binary Search Tree?</text>
+    <options>
+      <option value="0" selected="true">In-order</option>
+      <option value="1" selected="false">Pre-order</option>
+      <option value="2" selected="false">Post-order</option>
+      <option value="3" selected="false">Level-order</option>
+    </options>
+  </question>
+  <question id="question-21083843-5">
+    <number>3</number>
+    <text>The process of removing a node with one child in a BST involves replacing it with ________.</text>
+    <options>
+      <option value="0" selected="true">Its only child</option>
+      <option value="1" selected="false">The root node</option>
+      <option value="2" selected="false">The maximum node</option>
+      <option value="3" selected="false">The minimum node</option>
+    </options>
+  </question>
+  <question id="question-21083843-3">
+    <number>4</number>
+    <text>A binary tree is full when:</text>
+    <options>
+      <option value="0" selected="true">Every node has 0 or 2 children</option>
+      <option value="1" selected="false">Every level is completely filled</option>
+      <option value="2" selected="false">Every node has exactly 1 child</option>
+      <option value="3" selected="false">The left subtree has more nodes than the right</option>
+    </options>
+  </question>
+  <question id="question-21083843-2">
+    <number>5</number>
+    <text>What is the average-case time complexity of searching for a value in a balanced Binary Search Tree?</text>
+    <options>
+      <option value="0" selected="true">O(log N)</option>
+      <option value="1" selected="false">O(N)</option>
+      <option value="2" selected="false">O(N log N)</option>
+      <option value="3" selected="false">O(1)</option>
+    </options>
+  </question>
+</quiz_capture>

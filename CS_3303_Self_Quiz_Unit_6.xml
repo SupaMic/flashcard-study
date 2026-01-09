@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:08.199Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239235-3">
+    <number>1</number>
+    <text>What is the primary goal of pattern matching algorithms?</text>
+    <options>
+      <option value="0" selected="true">Finding occurrences of a pattern in a text</option>
+      <option value="1" selected="false">Sorting strings</option>
+      <option value="2" selected="false">Encrypting text</option>
+      <option value="3" selected="false">Counting the number of words in a string</option>
+    </options>
+  </question>
+  <question id="question-21239235-4">
+    <number>2</number>
+    <text>Which searching algorithm is used in databases for fast lookups?</text>
+    <options>
+      <option value="0" selected="true">Binary search</option>
+      <option value="1" selected="false">Linear search</option>
+      <option value="2" selected="false">Bubble sort</option>
+      <option value="3" selected="false">Insertion sort</option>
+    </options>
+  </question>
+  <question id="question-21239235-2">
+    <number>3</number>
+    <text>What is the worst-case time complexity of the Knuth-Morris-Pratt (KMP) algorithm?</text>
+    <options>
+      <option value="0" selected="true">O(n + m)</option>
+      <option value="1" selected="false">O(n²)</option>
+      <option value="2" selected="false">O(n log m)</option>
+      <option value="3" selected="false">O(m log n)</option>
+    </options>
+  </question>
+  <question id="question-21239235-1">
+    <number>4</number>
+    <text>What is the main drawback of the naive pattern matching algorithm?</text>
+    <options>
+      <option value="0" selected="true">High time complexity due to excessive comparisons</option>
+      <option value="1" selected="false">Requires large memory for preprocessing</option>
+      <option value="2" selected="false">It cannot find multiple occurrences of a pattern</option>
+      <option value="3" selected="false">Only works for numerical strings</option>
+    </options>
+  </question>
+  <question id="question-21239235-5">
+    <number>5</number>
+    <text>Which pattern matching algorithm is most effective for searching short patterns in long texts?</text>
+    <options>
+      <option value="0" selected="true">Boyer-Moore Algorithm</option>
+      <option value="1" selected="false">Knuth-Morris-Pratt (KMP) Algorithm</option>
+      <option value="2" selected="false">Naive Pattern Matching Algorithm</option>
+      <option value="3" selected="false">Brute Force Algorithm</option>
+    </options>
+  </question>
+</quiz_capture>

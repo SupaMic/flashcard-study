@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:22.886Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239394-5">
+    <number>1</number>
+    <text>Which type of probing reduces clustering in hash tables?</text>
+    <options>
+      <option value="0" selected="true">Quadratic Probing</option>
+      <option value="1" selected="false">Linear Probing</option>
+      <option value="2" selected="false">Separate Chaining</option>
+      <option value="3" selected="false">Chained Hashing</option>
+    </options>
+  </question>
+  <question id="question-21239394-2">
+    <number>2</number>
+    <text>What is the main advantage of Knuth-Morris-Pratt (KMP) over the Naïve approach?</text>
+    <options>
+      <option value="0" selected="true">Avoids redundant comparisons</option>
+      <option value="1" selected="false">Uses extra memory for hashing</option>
+      <option value="2" selected="false">Always finds the longest pattern</option>
+      <option value="3" selected="false">Works only for numeric patterns</option>
+    </options>
+  </question>
+  <question id="question-21239394-3">
+    <number>3</number>
+    <text>What does the Knuth-Morris-Pratt (KMP) algorithm use to avoid unnecessary comparisons?</text>
+    <options>
+      <option value="0" selected="true">A prefix-suffix table (LPS (Longest Prefix Suffix) array)</option>
+      <option value="1" selected="false">A hash function</option>
+      <option value="2" selected="false">Randomized searching</option>
+      <option value="3" selected="false">A brute force approach</option>
+    </options>
+  </question>
+  <question id="question-21239394-4">
+    <number>4</number>
+    <text>Which of the following is a common hashing technique?</text>
+    <options>
+      <option value="0" selected="true">Linear Probing</option>
+      <option value="1" selected="false">Quick Sort</option>
+      <option value="2" selected="false">Binary Search</option>
+      <option value="3" selected="false">Dijkstra’s Algorithm</option>
+    </options>
+  </question>
+  <question id="question-21239394-1">
+    <number>5</number>
+    <text>What is the primary issue with hash tables when handling duplicate keys?</text>
+    <options>
+      <option value="0" selected="true">Collisions occur more frequently</option>
+      <option value="1" selected="false">They take up more memory</option>
+      <option value="2" selected="false">The hash function must be modified</option>
+      <option value="3" selected="false">They require additional sorting operations</option>
+    </options>
+  </question>
+</quiz_capture>

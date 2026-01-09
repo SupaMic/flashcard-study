@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:30.054Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Graded Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239728-14">
+    <number>1</number>
+    <text>If a list contains duplicate values, what index does the linear search return when searching for a target value?</text>
+    <options>
+      <option value="0" selected="true">The index of the first occurrence</option>
+      <option value="1" selected="false">The index of the last occurrence</option>
+      <option value="2" selected="false">All indexes of the target value</option>
+      <option value="3" selected="false">An error</option>
+    </options>
+  </question>
+  <question id="question-21239728-13">
+    <number>2</number>
+    <text>What is the primary goal of pattern matching algorithms?</text>
+    <options>
+      <option value="0" selected="true">Finding occurrences of a pattern in a text</option>
+      <option value="1" selected="false">Sorting strings</option>
+      <option value="2" selected="false">Encrypting text</option>
+      <option value="3" selected="false">Counting the number of words in a string</option>
+    </options>
+  </question>
+  <question id="question-21239728-4">
+    <number>3</number>
+    <text>What is the primary property of a Binary Search Tree (BST)?</text>
+    <options>
+      <option value="0" selected="true">Left subtree nodes have smaller values than the root, and right subtree nodes have larger values.</option>
+      <option value="1" selected="false">Every node has at most two children.</option>
+      <option value="2" selected="false">All nodes have equal values.</option>
+      <option value="3" selected="false">Nodes are arranged in a complete binary tree structure.</option>
+    </options>
+  </question>
+  <question id="question-21239728-15">
+    <number>4</number>
+    <text>Binary search cannot be applied to which type of data structure?</text>
+    <options>
+      <option value="0" selected="true">An unsorted array</option>
+      <option value="1" selected="false">A sorted array</option>
+      <option value="2" selected="false">A sorted linked list</option>
+      <option value="3" selected="false">A list with unique elements</option>
+    </options>
+  </question>
+  <question id="question-21239728-11">
+    <number>5</number>
+    <text>Which pattern matching algorithm is most effective for searching short patterns in long texts?</text>
+    <options>
+      <option value="0" selected="true">Boyer-Moore Algorithm</option>
+      <option value="1" selected="false">Knuth-Morris-Pratt (KMP) Algorithm</option>
+      <option value="2" selected="false">Naive Pattern Matching Algorithm</option>
+      <option value="3" selected="false">Brute Force Algorithm</option>
+    </options>
+  </question>
+  <question id="question-21239728-3">
+    <number>6</number>
+    <text>What type of data structure is generally used to implement an iterative in-order traversal?</text>
+    <options>
+      <option value="0" selected="true">Stack</option>
+      <option value="1" selected="false">Queue</option>
+      <option value="2" selected="false">Linked List</option>
+      <option value="3" selected="false">Heap</option>
+    </options>
+  </question>
+  <question id="question-21239728-10">
+    <number>7</number>
+    <text>Which tree traversal visits nodes in the order: left subtree, root, right subtree?</text>
+    <options>
+      <option value="0" selected="true">In-order</option>
+      <option value="1" selected="false">Pre-order</option>
+      <option value="2" selected="false">Post-order</option>
+      <option value="3" selected="false">Level-order</option>
+    </options>
+  </question>
+  <question id="question-21239728-12">
+    <number>8</number>
+    <text>What is the worst-case time complexity of the binary search algorithm?</text>
+    <options>
+      <option value="0" selected="true">O(log n)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(1)</option>
+      <option value="3" selected="false">O(n2)</option>
+    </options>
+  </question>
+  <question id="question-21239728-5">
+    <number>9</number>
+    <text>A binary tree is full when:</text>
+    <options>
+      <option value="0" selected="true">Every node has 0 or 2 children</option>
+      <option value="1" selected="false">Every level is completely filled</option>
+      <option value="2" selected="false">Every node has exactly 1 child</option>
+      <option value="3" selected="false">The left subtree has more nodes than the right</option>
+    </options>
+  </question>
+  <question id="question-21239728-7">
+    <number>10</number>
+    <text>A post-order traversal is particularly useful for ______ trees before deletion.</text>
+    <options>
+      <option value="0" selected="true">Deleting</option>
+      <option value="1" selected="false">Searching</option>
+      <option value="2" selected="false">Sorting</option>
+      <option value="3" selected="false">Coloring</option>
+    </options>
+  </question>
+  <question id="question-21239728-8">
+    <number>11</number>
+    <text>The two main techniques used in dynamic programming to store intermediate results are ______ and tabulation.</text>
+    <options>
+      <option value="0" selected="true">Memorization</option>
+      <option value="1" selected="false">Sorting</option>
+      <option value="2" selected="false">Brute force</option>
+      <option value="3" selected="false">Approximation</option>
+    </options>
+  </question>
+  <question id="question-21239728-9">
+    <number>12</number>
+    <text>What happens when you remove the root from a max heap?</text>
+    <options>
+      <option value="0" selected="true">The largest element is removed, and the heap is restructured</option>
+      <option value="1" selected="false">The smallest element is removed</option>
+      <option value="2" selected="false">The tree is completely reconstructed</option>
+      <option value="3" selected="false">The heap becomes unbalanced</option>
+    </options>
+  </question>
+  <question id="question-21239728-6">
+    <number>13</number>
+    <text>Which data structure is best suited for implementing a priority queue?</text>
+    <options>
+      <option value="0" selected="true">Heap</option>
+      <option value="1" selected="false">Stack</option>
+      <option value="2" selected="false">Queue</option>
+      <option value="3" selected="false">Linked List</option>
+    </options>
+  </question>
+  <question id="question-21239728-2">
+    <number>14</number>
+    <text>A balanced BST ensures efficient searching, insertion, and deletion.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-21239728-1">
+    <number>15</number>
+    <text>In a binary tree, _______ traversal method is used to find the correct position for inserting a new node.</text>
+    <options>
+      <option value="0" selected="true">Level-order</option>
+      <option value="1" selected="false">Pre-order</option>
+      <option value="2" selected="false">Post-order</option>
+      <option value="3" selected="false">In-order</option>
+    </options>
+  </question>
+</quiz_capture>

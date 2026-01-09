@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:13.415Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239297-5">
+    <number>1</number>
+    <text>___________ is the primary purpose of a hash table.</text>
+    <options>
+      <option value="0" selected="true">Storing data in key-value pairs for quick retrieval</option>
+      <option value="1" selected="false">Sorting data</option>
+      <option value="2" selected="false">Encrypting sensitive information</option>
+      <option value="3" selected="false">Storing data in sequential order</option>
+    </options>
+  </question>
+  <question id="question-21239297-4">
+    <number>2</number>
+    <text>Which string-matching algorithm is best suited for searching multiple patterns simultaneously?</text>
+    <options>
+      <option value="0" selected="true">Aho-Corasick Algorithm</option>
+      <option value="1" selected="false">Knuth-Morris-Pratt (KMP) Algorithm</option>
+      <option value="2" selected="false">Naive String-Matching Algorithm</option>
+      <option value="3" selected="false">Brute Force Algorithm</option>
+    </options>
+  </question>
+  <question id="question-21239297-3">
+    <number>3</number>
+    <text>In an array of 1000 elements, how many comparisons does binary search make in the worst case?</text>
+    <options>
+      <option value="0" selected="true">Around 10</option>
+      <option value="1" selected="false">Around 100</option>
+      <option value="2" selected="false">Around 500</option>
+      <option value="3" selected="false">1000</option>
+    </options>
+  </question>
+  <question id="question-21239297-1">
+    <number>4</number>
+    <text>What is the best-case time complexity of linear search?</text>
+    <options>
+      <option value="0" selected="true">O(1)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(log n)</option>
+      <option value="3" selected="false">O(n2)</option>
+    </options>
+  </question>
+  <question id="question-21239297-2">
+    <number>5</number>
+    <text>Which string-matching algorithm efficiently avoids unnecessary comparisons, making it suitable for structured binary data search?</text>
+    <options>
+      <option value="0" selected="true">Knuth-Morris-Pratt (KMP) Algorithm</option>
+      <option value="1" selected="false">Rabin-Karp Algorithm</option>
+      <option value="2" selected="false">Boyer-Moore Algorithm</option>
+      <option value="3" selected="false">Aho-Corasick Algorithm</option>
+    </options>
+  </question>
+</quiz_capture>

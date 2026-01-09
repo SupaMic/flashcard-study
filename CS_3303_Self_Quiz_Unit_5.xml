@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:01:50.894Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 5</quiz>
+  </metadata>
+  <question id="question-21126696-3">
+    <number>1</number>
+    <text>Which tree traversal visits nodes in the order: left subtree, root, right subtree?</text>
+    <options>
+      <option value="0" selected="true">In-order</option>
+      <option value="1" selected="false">Pre-order</option>
+      <option value="2" selected="false">Post-order</option>
+      <option value="3" selected="false">Level-order</option>
+    </options>
+  </question>
+  <question id="question-21126696-1">
+    <number>2</number>
+    <text>Which sorting algorithm uses a binary heap to achieve O(n log n) complexity?</text>
+    <options>
+      <option value="0" selected="true">Heap Sort</option>
+      <option value="1" selected="false">Quick Sort</option>
+      <option value="2" selected="false">Merge Sort</option>
+      <option value="3" selected="false">Bubble Sort</option>
+    </options>
+  </question>
+  <question id="question-21126696-4">
+    <number>3</number>
+    <text>In a priority queue implemented using a heap, how do you decrease the priority of an element?</text>
+    <options>
+      <option value="0" selected="true">Decrease its key value and apply heapify</option>
+      <option value="1" selected="false">Remove and reinsert the element</option>
+      <option value="2" selected="false">Increase its key value</option>
+      <option value="3" selected="false">Move it to the root</option>
+    </options>
+  </question>
+  <question id="question-21126696-5">
+    <number>4</number>
+    <text>Which recursive approach is commonly used to find the height of a binary tree?</text>
+    <options>
+      <option value="0" selected="true">Return the maximum depth of the left and right subtrees plus one</option>
+      <option value="1" selected="false">Count the number of nodes in the left subtree only</option>
+      <option value="2" selected="false">Traverse the tree iteratively</option>
+      <option value="3" selected="false">Return the sum of all node values</option>
+    </options>
+  </question>
+  <question id="question-21126696-2">
+    <number>5</number>
+    <text>Which data structure is best suited for implementing a priority queue?</text>
+    <options>
+      <option value="0" selected="true">Heap</option>
+      <option value="1" selected="false">Stack</option>
+      <option value="2" selected="false">Queue</option>
+      <option value="3" selected="false">Linked List</option>
+    </options>
+  </question>
+</quiz_capture>

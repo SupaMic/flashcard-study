@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:11.231Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239277-2">
+    <number>1</number>
+    <text>If a list contains duplicate values, what index does the linear search return when searching for a target value?</text>
+    <options>
+      <option value="0" selected="true">The index of the first occurrence</option>
+      <option value="1" selected="false">The index of the last occurrence</option>
+      <option value="2" selected="false">All indexes of the target value</option>
+      <option value="3" selected="false">An error</option>
+    </options>
+  </question>
+  <question id="question-21239277-1">
+    <number>2</number>
+    <text>______________ is a major disadvantage of the linear search algorithm.</text>
+    <options>
+      <option value="0" selected="true">Slow for large datasets</option>
+      <option value="1" selected="false">Works only with sorted arrays</option>
+      <option value="2" selected="false">Requires additional memory</option>
+      <option value="3" selected="false">Does not work with negative numbers</option>
+    </options>
+  </question>
+  <question id="question-21239277-3">
+    <number>3</number>
+    <text>Binary search cannot be applied to which type of data structure?</text>
+    <options>
+      <option value="0" selected="true">An unsorted array</option>
+      <option value="1" selected="false">A sorted array</option>
+      <option value="2" selected="false">A sorted linked list</option>
+      <option value="3" selected="false">A list with unique elements</option>
+    </options>
+  </question>
+  <question id="question-21239277-5">
+    <number>4</number>
+    <text>How does binary search narrow down the search space?</text>
+    <options>
+      <option value="0" selected="true">By dividing it into two halves</option>
+      <option value="1" selected="false">By doubling the range</option>
+      <option value="2" selected="false">By checking all elements</option>
+      <option value="3" selected="false">By sorting the array</option>
+    </options>
+  </question>
+  <question id="question-21239277-4">
+    <number>5</number>
+    <text>What is the &quot;load factor&quot; in the context of hash tables?</text>
+    <options>
+      <option value="0" selected="true">The ratio of used slots to total slots in the table</option>
+      <option value="1" selected="false">The total number of collisions</option>
+      <option value="2" selected="false">The number of hash functions used</option>
+      <option value="3" selected="false">The number of keys stored in the table</option>
+    </options>
+  </question>
+</quiz_capture>

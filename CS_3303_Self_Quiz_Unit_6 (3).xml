@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:16.055Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239335-2">
+    <number>1</number>
+    <text>Which searching algorithm is commonly implemented using recursion?</text>
+    <options>
+      <option value="0" selected="true">Binary search</option>
+      <option value="1" selected="false">Linear search</option>
+      <option value="2" selected="false">Bubble search</option>
+      <option value="3" selected="false">Hash search</option>
+    </options>
+  </question>
+  <question id="question-21239335-4">
+    <number>2</number>
+    <text>What is the worst-case time complexity of the binary search algorithm?</text>
+    <options>
+      <option value="0" selected="true">O(log n)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(1)</option>
+      <option value="3" selected="false">O(n2)</option>
+    </options>
+  </question>
+  <question id="question-21239335-1">
+    <number>3</number>
+    <text>What is the worst-case time complexity of the linear search algorithm?</text>
+    <options>
+      <option value="0" selected="true">O(n)</option>
+      <option value="1" selected="false">O(log n)</option>
+      <option value="2" selected="false">O(1)</option>
+      <option value="3" selected="false">O(n2)</option>
+    </options>
+  </question>
+  <question id="question-21239335-5">
+    <number>4</number>
+    <text>Which pattern matching algorithm is most efficient for DNA sequence matching when dealing with long repeating substrings?</text>
+    <options>
+      <option value="0" selected="true">Knuth-Morris-Pratt (KMP)</option>
+      <option value="1" selected="false">Rabin-Karp</option>
+      <option value="2" selected="false">Naive String Matching</option>
+      <option value="3" selected="false">Boyer-Moore</option>
+    </options>
+  </question>
+  <question id="question-21239335-3">
+    <number>5</number>
+    <text>What happens when the load factor of a hash table becomes too high?</text>
+    <options>
+      <option value="0" selected="true">Performance degrades due to increased collisions</option>
+      <option value="1" selected="false">The hash table crashes</option>
+      <option value="2" selected="false">The hash function stops working</option>
+      <option value="3" selected="false">All elements are deleted</option>
+    </options>
+  </question>
+</quiz_capture>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:20:26.506Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 3</quiz>
+  </metadata>
+  <question id="question-20918530-5">
+    <number>1</number>
+    <text>In a circular queue, if rear == front - 1, the queue is full.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-20918530-3">
+    <number>2</number>
+    <text>The front of a circular queue is used for _______.</text>
+    <options>
+      <option value="0" selected="true">Removing elements</option>
+      <option value="1" selected="false">Inserting elements</option>
+      <option value="2" selected="false">Sorting elements</option>
+      <option value="3" selected="false">Searching elements</option>
+    </options>
+  </question>
+  <question id="question-20918530-4">
+    <number>3</number>
+    <text>In a priority queue, elements are dequeued based on their priority rather than their order of arrival.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-20918530-2">
+    <number>4</number>
+    <text>What is the main reason recursion is implemented using a stack?</text>
+    <options>
+      <option value="0" selected="true">To keep track of function calls and local variables</option>
+      <option value="1" selected="false">To make code execution faster</option>
+      <option value="2" selected="false">To reduce the number of function calls</option>
+      <option value="3" selected="false">To store global variables</option>
+    </options>
+  </question>
+  <question id="question-20918530-1">
+    <number>5</number>
+    <text>What is the main advantage of a circular queue over a linear queue?</text>
+    <options>
+      <option value="0" selected="true">It efficiently utilizes memory by reusing empty spaces</option>
+      <option value="1" selected="false">It allows infinite insertions</option>
+      <option value="2" selected="false">It eliminates the need for pointers</option>
+      <option value="3" selected="false">It works faster than all other data structures</option>
+    </options>
+  </question>
+</quiz_capture>

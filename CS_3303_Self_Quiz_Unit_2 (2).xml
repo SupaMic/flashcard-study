@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:05:43.782Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 2</quiz>
+  </metadata>
+  <question id="question-20788090-1">
+    <number>1</number>
+    <text>The main disadvantage of an array compared to a linked list is its ______ size.</text>
+    <options>
+      <option value="0" selected="true">Fixed</option>
+      <option value="1" selected="false">Dynamic</option>
+      <option value="2" selected="false">Variable</option>
+      <option value="3" selected="false">Adjustable</option>
+    </options>
+  </question>
+  <question id="question-20788090-3">
+    <number>2</number>
+    <text>What type of memory allocation does an array use?</text>
+    <options>
+      <option value="0" selected="true">Contiguous memory allocation</option>
+      <option value="1" selected="false">Non-contiguous memory allocation</option>
+      <option value="2" selected="false">Linked memory allocation</option>
+      <option value="3" selected="false">Fragmented memory allocation</option>
+    </options>
+  </question>
+  <question id="question-20788090-2">
+    <number>3</number>
+    <text>What is the time complexity of traversing a singly linked list with N nodes?</text>
+    <options>
+      <option value="0" selected="true">O(N)</option>
+      <option value="1" selected="false">O(1)</option>
+      <option value="2" selected="false">O(log N)</option>
+      <option value="3" selected="false">O(N²)</option>
+    </options>
+  </question>
+  <question id="question-20788090-4">
+    <number>4</number>
+    <text>What is the time complexity of inserting a new node at the beginning of a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">O(1)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(log n)</option>
+      <option value="3" selected="false">O(n²)</option>
+    </options>
+  </question>
+  <question id="question-20788090-5">
+    <number>5</number>
+    <text>What happens when an attempt is made to access an array element beyond its declared size?</text>
+    <options>
+      <option value="0" selected="true">Runtime error or undefined behaviour.</option>
+      <option value="1" selected="false">Compiler error</option>
+      <option value="2" selected="false">The program safely ignores it</option>
+      <option value="3" selected="false">The last element is returned instead</option>
+    </options>
+  </question>
+</quiz_capture>

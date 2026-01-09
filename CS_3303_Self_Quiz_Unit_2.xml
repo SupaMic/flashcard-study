@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:02:08.930Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 2</quiz>
+  </metadata>
+  <question id="question-20788071-1">
+    <number>1</number>
+    <text>Which operation is most time-consuming in a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Deleting the last node</option>
+      <option value="1" selected="false">Inserting at the head</option>
+      <option value="2" selected="false">Accessing the first node</option>
+      <option value="3" selected="false">Traversing from head to tail</option>
+    </options>
+  </question>
+  <question id="question-20788071-3">
+    <number>2</number>
+    <text>Which term best describes the ability to directly access any element in an array using its index?</text>
+    <options>
+      <option value="0" selected="true">Random Access</option>
+      <option value="1" selected="false">Sequential access</option>
+      <option value="2" selected="false">Pointer based access</option>
+      <option value="3" selected="false">Indexed access</option>
+    </options>
+  </question>
+  <question id="question-20788071-5">
+    <number>3</number>
+    <text>What is the main disadvantage of inserting a new node at the tail of a singly linked list without a tail pointer?</text>
+    <options>
+      <option value="0" selected="true">It requires traversing the entire list to find the last node</option>
+      <option value="1" selected="false">It is impossible to insert at the tail</option>
+      <option value="2" selected="false">The inserted node always points to the head</option>
+      <option value="3" selected="false">The inserted node gets lost in memory</option>
+    </options>
+  </question>
+  <question id="question-20788071-4">
+    <number>4</number>
+    <text>What is a key difference between an array and a linked list?</text>
+    <options>
+      <option value="0" selected="true">Arrays use contiguous memory, whereas linked lists use non-contiguous memory</option>
+      <option value="1" selected="false">Arrays can store different data types, but linked lists cannot</option>
+      <option value="2" selected="false">Linked lists allow only fixed-size storage</option>
+      <option value="3" selected="false">Arrays do not allow random access</option>
+    </options>
+  </question>
+  <question id="question-20788071-2">
+    <number>5</number>
+    <text>What is the time complexity of accessing an element at a known index in an array?</text>
+    <options>
+      <option value="0" selected="true">O(1)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(log n)</option>
+      <option value="3" selected="false">O(n²)</option>
+    </options>
+  </question>
+</quiz_capture>

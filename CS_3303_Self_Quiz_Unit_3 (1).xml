@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:21:17.593Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 3</quiz>
+  </metadata>
+  <question id="question-20918570-1">
+    <number>1</number>
+    <text>For which operation is the front of a queue used?</text>
+    <options>
+      <option value="0" selected="true">Removing elements</option>
+      <option value="1" selected="false">Adding elements</option>
+      <option value="2" selected="false">Sorting elements</option>
+      <option value="3" selected="false">Searching elements</option>
+    </options>
+  </question>
+  <question id="question-20918570-2">
+    <number>2</number>
+    <text>If an element is removed from an empty queue, a condition known as _______ occurs.</text>
+    <options>
+      <option value="0" selected="true">Underflow</option>
+      <option value="1" selected="false">Overflow</option>
+      <option value="2" selected="false">Runtime Error</option>
+      <option value="3" selected="false">Stack Crash</option>
+    </options>
+  </question>
+  <question id="question-20918570-4">
+    <number>3</number>
+    <text>Which of the following data structures is used to implement a priority queue?</text>
+    <options>
+      <option value="0" selected="true">Heap</option>
+      <option value="1" selected="false">Stack</option>
+      <option value="2" selected="false">Linked List</option>
+      <option value="3" selected="false">Graph</option>
+    </options>
+  </question>
+  <question id="question-20918570-3">
+    <number>4</number>
+    <text>A circular queue can be efficiently implemented using _______.</text>
+    <options>
+      <option value="0" selected="true">Arrays or linked lists</option>
+      <option value="1" selected="false">Stacks</option>
+      <option value="2" selected="false">Trees</option>
+      <option value="3" selected="false">Hash tables</option>
+    </options>
+  </question>
+  <question id="question-20918570-5">
+    <number>5</number>
+    <text>What data structure is used for evaluating postfix expressions?</text>
+    <options>
+      <option value="0" selected="true">Stack</option>
+      <option value="1" selected="false">Queue</option>
+      <option value="2" selected="false">Linked List</option>
+      <option value="3" selected="false">Tree</option>
+    </options>
+  </question>
+</quiz_capture>

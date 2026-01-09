@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:01:57.062Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 5</quiz>
+  </metadata>
+  <question id="question-21126711-4">
+    <number>1</number>
+    <text>How does a Red-Black tree resolve a violation when two consecutive red nodes appear after insertion?</text>
+    <options>
+      <option value="0" selected="true">Recoloring and rotations are applied to fix the issue</option>
+      <option value="1" selected="false">The tree remains unchanged</option>
+      <option value="2" selected="false">The violating node is recolored to black</option>
+      <option value="3" selected="false">The violating node is deleted</option>
+    </options>
+  </question>
+  <question id="question-21126711-3">
+    <number>2</number>
+    <text>What is the worst-case time complexity of inserting a node in an AVL tree?</text>
+    <options>
+      <option value="0" selected="true">O(log n)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(n log n)</option>
+      <option value="3" selected="false">O(1)</option>
+    </options>
+  </question>
+  <question id="question-21126711-1">
+    <number>3</number>
+    <text>Which operation helps maintain balance in a Red-Black tree after insertion?</text>
+    <options>
+      <option value="0" selected="true">Rotations and recoloring</option>
+      <option value="1" selected="false">Only recoloring</option>
+      <option value="2" selected="false">Only rotations</option>
+      <option value="3" selected="false">Deleting the root</option>
+    </options>
+  </question>
+  <question id="question-21126711-5">
+    <number>4</number>
+    <text>Which of the following properties is unique to AVL trees but not necessarily guaranteed to Red-Black trees?</text>
+    <options>
+      <option value="0" selected="true">The balance factor of any node is between -1 and 1</option>
+      <option value="1" selected="false">Every path from root to leaf has the same number of black nodes</option>
+      <option value="2" selected="false">The tree is always strictly balanced</option>
+      <option value="3" selected="false">The tree allows duplicate keys</option>
+    </options>
+  </question>
+  <question id="question-21126711-2">
+    <number>5</number>
+    <text>In a max-heap, the value of each parent node is ______ than or equal to the values of its child nodes.</text>
+    <options>
+      <option value="0" selected="true">Greater</option>
+      <option value="1" selected="false">Less</option>
+      <option value="2" selected="false">Equal</option>
+      <option value="3" selected="false">Divisible</option>
+    </options>
+  </question>
+</quiz_capture>

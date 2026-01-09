@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T19:07:03.550Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 2</quiz>
+  </metadata>
+  <question id="question-20788104-1">
+    <number>1</number>
+    <text>What is the primary advantage of a doubly linked list compared to a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Allows traversal in both directions</option>
+      <option value="1" selected="false">Searching is easy</option>
+      <option value="2" selected="false">Uses less memory</option>
+      <option value="3" selected="false">Elements are stored in sorted order</option>
+    </options>
+  </question>
+  <question id="question-20788104-4">
+    <number>2</number>
+    <text>In an array, elements are stored in ______ memory locations.</text>
+    <options>
+      <option value="0" selected="true">Contiguous</option>
+      <option value="1" selected="false">Random</option>
+      <option value="2" selected="false">Non-contiguous</option>
+      <option value="3" selected="false">Fragmented</option>
+    </options>
+  </question>
+  <question id="question-20788104-2">
+    <number>3</number>
+    <text>What is the main advantage of using a doubly linked list over a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Allows traversal in both directions</option>
+      <option value="1" selected="false">Uses less memory</option>
+      <option value="2" selected="false">Requires no additional pointer space</option>
+      <option value="3" selected="false">Faster access to random elements</option>
+    </options>
+  </question>
+  <question id="question-20788104-3">
+    <number>4</number>
+    <text>In a singly linked list, deleting a node requires modifying the ______ of the previous node.</text>
+    <options>
+      <option value="0" selected="true">Pointer</option>
+      <option value="1" selected="false">Data</option>
+      <option value="2" selected="false">Value</option>
+      <option value="3" selected="false">Position</option>
+    </options>
+  </question>
+  <question id="question-20788104-5">
+    <number>5</number>
+    <text>What is the best way to merge two sorted linked lists into one sorted list?</text>
+    <options>
+      <option value="0" selected="true">Use two pointers to compare elements and build the merged list</option>
+      <option value="1" selected="false">Append the second list to the first, then sort the result</option>
+      <option value="2" selected="false">Copy elements to an array, sort the array, then create a new list</option>
+      <option value="3" selected="false">Use recursion to rearrange the elements</option>
+    </options>
+  </question>
+</quiz_capture>

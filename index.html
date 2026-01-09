@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Study | Master Your Quizzes</title>
+    <meta name="description" content="Interactive flashcard study tool for XML quiz imports. Practice multiple choice questions with instant feedback.">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Flashcard Study</h1>
+            <p class="subtitle">Import your XML quizzes and start practicing</p>
+        </header>
+
+        <section class="upload-section" id="upload-section">
+            <div class="file-input-wrapper">
+                <button class="btn-upload">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    Upload XML Files
+                </button>
+                <input type="file" id="xml-input" accept=".xml" multiple>
+            </div>
+            <p id="file-status" style="margin-top: 1rem; color: var(--text-muted); font-size: 0.9rem;">No files selected</p>
+        </section>
+
+        <main class="quiz-container" id="quiz-container">
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+
+            <div id="question-view">
+                <div class="question-text" id="question-text">Loading question...</div>
+                <div class="options-grid" id="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+
+            <div class="footer-actions">
+                <div class="stats" id="stats">Question 0 of 0</div>
+                <button class="btn-next" id="btn-next">Next Question</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="flashcard-study.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2026-01-09T20:30:20.015Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Self-Quiz Unit 6</quiz>
+  </metadata>
+  <question id="question-21239367-4">
+    <number>1</number>
+    <text>Which of the following hashing methods uses a second hash function to resolve collisions?</text>
+    <options>
+      <option value="0" selected="true">Double Hashing</option>
+      <option value="1" selected="false">Quadratic Probing</option>
+      <option value="2" selected="false">Separate Chaining</option>
+      <option value="3" selected="false">Linear Probing</option>
+    </options>
+  </question>
+  <question id="question-21239367-5">
+    <number>2</number>
+    <text>Which of the following hashing techniques resolves collisions by storing multiple elements in the same bucket?</text>
+    <options>
+      <option value="0" selected="true">Separate Chaining</option>
+      <option value="1" selected="false">Linear Probing</option>
+      <option value="2" selected="false">Quadratic Probing</option>
+      <option value="3" selected="false">Double Hashing</option>
+    </options>
+  </question>
+  <question id="question-21239367-3">
+    <number>3</number>
+    <text>The Knuth-Morris-Pratt (KMP) algorithm is most efficient for:</text>
+    <options>
+      <option value="0" selected="true">Patterns with repeating prefixes</option>
+      <option value="1" selected="false">Random text with no repetition</option>
+      <option value="2" selected="false">Large text with small patterns</option>
+      <option value="3" selected="false">Small text with large patterns</option>
+    </options>
+  </question>
+  <question id="question-21239367-1">
+    <number>4</number>
+    <text>Which of the following is a drawback of open addressing?</text>
+    <options>
+      <option value="0" selected="true">Slower performance when the table is nearly full</option>
+      <option value="1" selected="false">Wastes memory due to linked lists</option>
+      <option value="2" selected="false">Requires additional hash functions</option>
+      <option value="3" selected="false">Cannot store duplicate keys</option>
+    </options>
+  </question>
+  <question id="question-21239367-2">
+    <number>5</number>
+    <text>What is the worst-case time complexity of searching in a hash table?</text>
+    <options>
+      <option value="0" selected="true">O(n)</option>
+      <option value="1" selected="false">O(log n)</option>
+      <option value="2" selected="false">O(1)</option>
+      <option value="3" selected="false">O(n²)</option>
+    </options>
+  </question>
+</quiz_capture>

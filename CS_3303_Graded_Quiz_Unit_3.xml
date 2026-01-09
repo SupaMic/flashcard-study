@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz_capture date="2025-12-02T20:44:24.968Z">
+  <metadata>
+    <course>CS 3303-01 - AY2026-T2</course>
+    <quiz>Graded Quiz Unit 3</quiz>
+  </metadata>
+  <question id="question-20941919-1">
+    <number>1</number>
+    <text>The Big-O notation represents the best-case performance of an algorithm.</text>
+    <options>
+      <option value="0" selected="true">False</option>
+      <option value="1" selected="false">True</option>
+    </options>
+  </question>
+  <question id="question-20941919-4">
+    <number>2</number>
+    <text>Which of the following best describes an Abstract Data Type (ADT)?</text>
+    <options>
+      <option value="0" selected="true">A mathematical model with defined operations but no specific implementation</option>
+      <option value="1" selected="false">A concrete implementation of a data structure</option>
+      <option value="2" selected="false">A programming language feature</option>
+      <option value="3" selected="false">A built-in data structure in programming</option>
+    </options>
+  </question>
+  <question id="question-20941919-8">
+    <number>3</number>
+    <text>In a singly linked list, each node contains a pointer to the ______ node.</text>
+    <options>
+      <option value="0" selected="true">Next</option>
+      <option value="1" selected="false">Previous</option>
+      <option value="2" selected="false">Middle</option>
+      <option value="3" selected="false">First</option>
+    </options>
+  </question>
+  <question id="question-20941919-11">
+    <number>4</number>
+    <text>Recursive functions use more memory than iterative functions because each recursive call is stored in the stack.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-20941919-15">
+    <number>5</number>
+    <text>In a priority queue, elements are dequeued based on their _______.</text>
+    <options>
+      <option value="0" selected="true">Priority level</option>
+      <option value="1" selected="false">Order of arrival</option>
+      <option value="2" selected="false">Random selection</option>
+      <option value="3" selected="false">Position in an array</option>
+    </options>
+  </question>
+  <question id="question-20941919-3">
+    <number>6</number>
+    <text>What is the time complexity of inserting an element at the beginning of a linked list?</text>
+    <options>
+      <option value="0" selected="true">O(1)</option>
+      <option value="1" selected="false">O(n)</option>
+      <option value="2" selected="false">O(log n)</option>
+      <option value="3" selected="false">O(n log n)</option>
+    </options>
+  </question>
+  <question id="question-20941919-7">
+    <number>7</number>
+    <text>In an array, all elements must be of the same data type.</text>
+    <options>
+      <option value="0" selected="true">True</option>
+      <option value="1" selected="false">False</option>
+    </options>
+  </question>
+  <question id="question-20941919-6">
+    <number>8</number>
+    <text>What is the main disadvantage of inserting a new node at the tail of a singly linked list without a tail pointer?</text>
+    <options>
+      <option value="0" selected="true">It requires traversing the entire list to find the last node</option>
+      <option value="1" selected="false">It is impossible to insert at the tail</option>
+      <option value="2" selected="false">The inserted node always points to the head</option>
+      <option value="3" selected="false">The inserted node gets lost in memory</option>
+    </options>
+  </question>
+  <question id="question-20941919-10">
+    <number>9</number>
+    <text>What is the main advantage of using a doubly linked list over a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Allows traversal in both directions</option>
+      <option value="1" selected="false">Uses less memory</option>
+      <option value="2" selected="false">Requires no additional pointer space</option>
+      <option value="3" selected="false">Faster access to random elements</option>
+    </options>
+  </question>
+  <question id="question-20941919-5">
+    <number>10</number>
+    <text>If an algorithm’s time complexity is O(1), what does it imply?</text>
+    <options>
+      <option value="0" selected="true">The execution time is constant, regardless of input size</option>
+      <option value="1" selected="false">The execution time increases linearly with input size</option>
+      <option value="2" selected="false">The execution time grows exponentially</option>
+      <option value="3" selected="false">The execution time is logarithmic</option>
+    </options>
+  </question>
+  <question id="question-20941919-14">
+    <number>11</number>
+    <text>For which operation is the front of a queue used?</text>
+    <options>
+      <option value="0" selected="true">Removing elements</option>
+      <option value="1" selected="false">Adding elements</option>
+      <option value="2" selected="false">Sorting elements</option>
+      <option value="3" selected="false">Searching elements</option>
+    </options>
+  </question>
+  <question id="question-20941919-9">
+    <number>12</number>
+    <text>What is the primary advantage of a doubly linked list compared to a singly linked list?</text>
+    <options>
+      <option value="0" selected="true">Allows traversal in both directions</option>
+      <option value="1" selected="false">Searching is easy</option>
+      <option value="2" selected="false">Uses less memory</option>
+      <option value="3" selected="false">Elements are stored in sorted order</option>
+    </options>
+  </question>
+  <question id="question-20941919-12">
+    <number>13</number>
+    <text>What is the main function of the &quot;push&quot; operation in a stack?</text>
+    <options>
+      <option value="0" selected="true">Adds an element to the top of the stack</option>
+      <option value="1" selected="false">Removes an element from the top of the stack</option>
+      <option value="2" selected="false">Retrieves the bottom element</option>
+      <option value="3" selected="false">Sorts the stack</option>
+    </options>
+  </question>
+  <question id="question-20941919-13">
+    <number>14</number>
+    <text>Which operation is used to remove an element from a queue?</text>
+    <options>
+      <option value="0" selected="true">Dequeue</option>
+      <option value="1" selected="false">Push</option>
+      <option value="2" selected="false">Pop</option>
+      <option value="3" selected="false">Insert</option>
+    </options>
+  </question>
+  <question id="question-20941919-2">
+    <number>15</number>
+    <text>What is the advantage of a linked list over an array?</text>
+    <options>
+      <option value="0" selected="true">Dynamic memory allocation</option>
+      <option value="1" selected="false">Faster access to elements</option>
+      <option value="2" selected="false">Fixed size allocation</option>
+      <option value="3" selected="false">Requires less memory</option>
+    </options>
+  </question>
+</quiz_capture>
